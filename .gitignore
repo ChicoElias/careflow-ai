@@ -1,0 +1,8 @@
+target/
+.m2repo/
+.idea/
+.vscode/
+*.iml
+.env
+logs/
+*.log

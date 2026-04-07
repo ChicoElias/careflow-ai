@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/careflow}
+    username: ${DB_USERNAME:careflow}
+    password: ${DB_PASSWORD:careflow}
