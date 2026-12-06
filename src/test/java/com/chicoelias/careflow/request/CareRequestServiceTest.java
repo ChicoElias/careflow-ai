@@ -14,6 +14,7 @@ import com.chicoelias.careflow.request.model.RequestCategory;
 import com.chicoelias.careflow.request.model.RequestStatus;
 import com.chicoelias.careflow.request.repository.CareRequestRepository;
 import com.chicoelias.careflow.request.service.CareRequestService;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -49,6 +50,11 @@ class CareRequestServiceTest {
 
     @InjectMocks
     private CareRequestService careRequestService;
+
+    @AfterEach
+    void clearSecurityContext() {
+        SecurityContextHolder.clearContext();
+    }
 
     @BeforeEach
     void setUp() {
